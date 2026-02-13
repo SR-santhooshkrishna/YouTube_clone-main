@@ -9,7 +9,7 @@
 
 A responsive YouTube interface clone built with HTML and CSS.
 
-![YouTube Clone Screenshot](Screenshot_web.jpg)
+![YouTube Clone Screenshot](Screenshot_web.png)
 
 ## Features
 
